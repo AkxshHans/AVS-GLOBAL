@@ -1,0 +1,1 @@
+export default { base: "./", build: { target: "es2022", chunkSizeWarningLimit: 2000, assetsInlineLimit: 0 } };

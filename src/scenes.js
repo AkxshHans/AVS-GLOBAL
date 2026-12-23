@@ -1,0 +1,48 @@
+export const scenes = {
+  de: {
+    scroll: "Scrollen",
+    hero: { eyebrow: "E-COMMERCE · INTERNATIONALE SPEDITION · GLOBALE LIEFERKETTEN", a: "Wir verbinden", b: "globalen Handel." },
+    svc: {
+      ghost: "UNSERE LEISTUNGEN",
+      a: "Fracht und Fulfillment.",
+      b: "Vernetzt von Anfang bis Ende.",
+      p1: "AVS Global Ventures koordiniert internationale Frachtbewegungen und E-Commerce-Abläufe – von der Abholung und Konsolidierung bis zur Auftragsabwicklung und Zustellung.",
+      p2: "Entdecken Sie Luft-, See-, Bahn- und Straßentransport sowie integrierte Fulfillment-Leistungen.",
+      pill: "Unternehmensprofil ansehen",
+    },
+    rel: {
+      a: "Global",
+      b: "verbunden",
+      p: "Koordinierte Fracht- und E-Commerce-Abläufe mit klarer Kommunikation, praktischer Planung und verlässlicher Ausführung.",
+      numbers: "AVS Global Ventures",
+      places: "Globale Handelskorridore",
+      iso: "Multimodal",
+      isoP: "Luft-, See-, Bahn- und Straßentransport sowie E-Commerce-Fulfillment.",
+    },
+    sea: { a: "Über Ozeane.", b: "Durch die Luft.", p: "AVS Global Ventures · E-Commerce & internationale Spedition" },
+    refs: "Unternehmensprofil",
+  },
+  en: {
+    scroll: "Scroll",
+    hero: { eyebrow: "E-COMMERCE · INTERNATIONAL FREIGHT FORWARDING · GLOBAL SUPPLY CHAINS", a: "Connecting", b: "global trade." },
+    svc: {
+      ghost: "OUR CAPABILITIES",
+      a: "Freight and fulfillment.",
+      b: "Connected end to end.",
+      p1: "AVS Global Ventures coordinates international freight movements and e-commerce operations — from pickup and consolidation to order fulfillment and delivery.",
+      p2: "Explore air, ocean, rail and road freight alongside integrated fulfillment services.",
+      pill: "Explore company profile",
+    },
+    rel: {
+      a: "Globally",
+      b: "connected",
+      p: "Coordinated freight and e-commerce operations, supported by clear communication, practical planning and dependable execution.",
+      numbers: "AVS Global Ventures",
+      places: "Global trade corridors",
+      iso: "Multimodal",
+      isoP: "Air, ocean, rail and road freight alongside e-commerce fulfillment.",
+    },
+    sea: { a: "Across oceans.", b: "Through the air.", p: "AVS Global Ventures · E-Commerce & International Freight Forwarding" },
+    refs: "Company profile",
+  },
+};
